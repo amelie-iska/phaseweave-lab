@@ -1,14 +1,14 @@
 {
   "schema": "phaseweave.numerai-front.v1",
-  "checked_utc": "2026-12-05T07:53:24+00:00",
+  "checked_utc": "2026-12-05T20:34:15+00:00",
   "leaderboard_metric": "MMC60 reputation",
   "latest_round": {
-    "number": 1413,
+    "number": 1414,
     "target": "target_jupiter_60",
-    "dataDatestamp": 20261203,
-    "openTime": "2026-12-04T12:56:17Z",
-    "closeTime": "2026-12-05T12:00:00Z",
-    "resolveTime": "2027-03-03T16:00:00Z"
+    "dataDatestamp": 20261204,
+    "openTime": "2026-12-05T13:12:20Z",
+    "closeTime": "2026-12-08T12:00:00Z",
+    "resolveTime": "2027-03-04T16:00:00Z"
   },
   "latest_generally_resolved": {
     "dataDatestamp": 20260907,
