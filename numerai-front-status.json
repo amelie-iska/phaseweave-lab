@@ -1,19 +1,19 @@
 {
   "schema": "phaseweave.numerai-front.v1",
-  "checked_utc": "2026-12-09T11:31:58+00:00",
+  "checked_utc": "2026-12-10T03:10:46+00:00",
   "leaderboard_metric": "MMC60 reputation",
   "latest_round": {
-    "number": 1415,
+    "number": 1416,
     "target": "target_jupiter_60",
-    "dataDatestamp": 20261207,
-    "openTime": "2026-12-08T12:56:19Z",
-    "closeTime": "2026-12-09T12:00:00Z",
-    "resolveTime": "2027-03-05T16:00:00Z"
+    "dataDatestamp": 20261208,
+    "openTime": "2026-12-09T13:08:22Z",
+    "closeTime": "2026-12-10T12:00:00Z",
+    "resolveTime": "2027-03-08T16:00:00Z"
   },
   "latest_generally_resolved": {
-    "dataDatestamp": 20260909,
-    "number": 1352,
-    "resolveTime": "2026-12-08T16:00:00Z",
+    "dataDatestamp": 20260910,
+    "number": 1353,
+    "resolveTime": "2026-12-09T16:00:00Z",
     "target": "target_ender_60"
   },
   "payout_scores": [
@@ -34,52 +34,52 @@
   ],
   "leaders": [
     {
-      "mmc60Rep": 0.017195345884858205,
+      "mmc60Rep": 0.017170853171040796,
       "rank": 1,
       "username": "valois300_1024"
     },
     {
-      "mmc60Rep": 0.017175371921903552,
+      "mmc60Rep": 0.017144518017056437,
       "rank": 2,
       "username": "hypochlorous"
     },
     {
-      "mmc60Rep": 0.016357935459565553,
+      "mmc60Rep": 0.016314614483225683,
       "rank": 3,
       "username": "valois200_1024"
     },
     {
-      "mmc60Rep": 0.015484570534844673,
+      "mmc60Rep": 0.01547503241635251,
       "rank": 4,
       "username": "valois400_1024"
     },
     {
-      "mmc60Rep": 0.015025821741885341,
+      "mmc60Rep": 0.015013551521978025,
       "rank": 5,
-      "username": "tdd_model24"
-    },
-    {
-      "mmc60Rep": 0.014975250033336095,
-      "rank": 6,
-      "username": "fors003"
-    },
-    {
-      "mmc60Rep": 0.01494015448996582,
-      "rank": 7,
-      "username": "kodama_ov"
-    },
-    {
-      "mmc60Rep": 0.014917016702089695,
-      "rank": 8,
       "username": "glas007"
     },
     {
-      "mmc60Rep": 0.01455094366380587,
+      "mmc60Rep": 0.014998778417646125,
+      "rank": 6,
+      "username": "tdd_model24"
+    },
+    {
+      "mmc60Rep": 0.014989957361904564,
+      "rank": 7,
+      "username": "fors003"
+    },
+    {
+      "mmc60Rep": 0.01490758192439009,
+      "rank": 8,
+      "username": "kodama_ov"
+    },
+    {
+      "mmc60Rep": 0.014543681274520995,
       "rank": 9,
       "username": "tdd_model34"
     },
     {
-      "mmc60Rep": 0.014461557799241253,
+      "mmc60Rep": 0.01444101382411428,
       "rank": 10,
       "username": "valois400_ty"
     }
