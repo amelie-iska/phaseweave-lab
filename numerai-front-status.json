@@ -1,6 +1,6 @@
 {
   "schema": "phaseweave.numerai-front.v1",
-  "checked_utc": "2026-12-11T15:13:32+00:00",
+  "checked_utc": "2026-12-12T09:39:50+00:00",
   "leaderboard_metric": "MMC60 reputation",
   "latest_round": {
     "number": 1418,
@@ -11,9 +11,9 @@
     "resolveTime": "2027-03-10T16:00:00Z"
   },
   "latest_generally_resolved": {
-    "dataDatestamp": 20260911,
-    "number": 1354,
-    "resolveTime": "2026-12-10T16:00:00Z",
+    "dataDatestamp": 20260914,
+    "number": 1355,
+    "resolveTime": "2026-12-11T16:00:00Z",
     "target": "target_ender_60"
   },
   "payout_scores": [
@@ -34,52 +34,52 @@
   ],
   "leaders": [
     {
-      "mmc60Rep": 0.017186809496796965,
+      "mmc60Rep": 0.017201401808854065,
       "rank": 1,
       "username": "hypochlorous"
     },
     {
-      "mmc60Rep": 0.01717747780957128,
+      "mmc60Rep": 0.01713441720351352,
       "rank": 2,
       "username": "valois300_1024"
     },
     {
-      "mmc60Rep": 0.016280966341090396,
+      "mmc60Rep": 0.016227545868037617,
       "rank": 3,
       "username": "valois200_1024"
     },
     {
-      "mmc60Rep": 0.015489442377910003,
+      "mmc60Rep": 0.015461424817634753,
       "rank": 4,
       "username": "valois400_1024"
     },
     {
-      "mmc60Rep": 0.015118850605944163,
+      "mmc60Rep": 0.01521593250333506,
       "rank": 5,
       "username": "glas007"
     },
     {
-      "mmc60Rep": 0.015066803216274847,
+      "mmc60Rep": 0.015153739780637993,
       "rank": 6,
       "username": "fors003"
     },
     {
-      "mmc60Rep": 0.0149356987487125,
+      "mmc60Rep": 0.01483106477175297,
       "rank": 7,
       "username": "tdd_model24"
     },
     {
-      "mmc60Rep": 0.014879619219417516,
+      "mmc60Rep": 0.014817160028635782,
       "rank": 8,
       "username": "kodama_ov"
     },
     {
-      "mmc60Rep": 0.014513805641711756,
+      "mmc60Rep": 0.01446458860012928,
       "rank": 9,
       "username": "tdd_model34"
     },
     {
-      "mmc60Rep": 0.014427284411020053,
+      "mmc60Rep": 0.014374497731233,
       "rank": 10,
       "username": "valois400_ty"
     }
