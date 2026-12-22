@@ -1,6 +1,6 @@
 {
   "schema": "phaseweave.numerai-front.v1",
-  "checked_utc": "2026-12-22T14:09:24+00:00",
+  "checked_utc": "2026-12-22T23:11:31+00:00",
   "leaderboard_metric": "MMC60 reputation",
   "latest_round": {
     "number": 1425,
@@ -11,9 +11,9 @@
     "resolveTime": "2027-03-19T16:00:00Z"
   },
   "latest_generally_resolved": {
-    "dataDatestamp": 20260922,
-    "number": 1361,
-    "resolveTime": "2026-12-21T16:00:00Z",
+    "dataDatestamp": 20260923,
+    "number": 1362,
+    "resolveTime": "2026-12-22T16:00:00Z",
     "target": "target_ender_60"
   },
   "payout_scores": [
@@ -34,52 +34,52 @@
   ],
   "leaders": [
     {
-      "mmc60Rep": 0.017015251670122578,
+      "mmc60Rep": 0.017015262873361726,
       "rank": 1,
       "username": "valois300_1024"
     },
     {
-      "mmc60Rep": 0.016958072218065355,
+      "mmc60Rep": 0.01692729144407713,
       "rank": 2,
       "username": "hypochlorous"
     },
     {
-      "mmc60Rep": 0.015964916454200676,
+      "mmc60Rep": 0.0159782894775986,
       "rank": 3,
-      "username": "valois200_1024"
-    },
-    {
-      "mmc60Rep": 0.015878061159044228,
-      "rank": 4,
       "username": "glas007"
     },
     {
-      "mmc60Rep": 0.015647890763184548,
+      "mmc60Rep": 0.015946508423138987,
+      "rank": 4,
+      "username": "valois200_1024"
+    },
+    {
+      "mmc60Rep": 0.015682920821369236,
       "rank": 5,
       "username": "fors003"
     },
     {
-      "mmc60Rep": 0.015350849173899927,
+      "mmc60Rep": 0.01533701606924006,
       "rank": 6,
       "username": "valois400_1024"
     },
     {
-      "mmc60Rep": 0.014517117602531882,
+      "mmc60Rep": 0.014484952777967509,
       "rank": 7,
       "username": "kodama_ov"
     },
     {
-      "mmc60Rep": 0.014347969915325982,
+      "mmc60Rep": 0.014388147354430326,
       "rank": 8,
       "username": "fors002"
     },
     {
-      "mmc60Rep": 0.014148399040112312,
+      "mmc60Rep": 0.014138196146326044,
       "rank": 9,
       "username": "valois400_ty"
     },
     {
-      "mmc60Rep": 0.014079373643395213,
+      "mmc60Rep": 0.014049682852682481,
       "rank": 10,
       "username": "tdd_model34"
     }
