@@ -1,6 +1,6 @@
 {
   "schema": "phaseweave.numerai-front.v1",
-  "checked_utc": "2026-12-21T15:30:58+00:00",
+  "checked_utc": "2026-12-22T00:40:49+00:00",
   "leaderboard_metric": "MMC60 reputation",
   "latest_round": {
     "number": 1424,
@@ -11,9 +11,9 @@
     "resolveTime": "2027-03-18T16:00:00Z"
   },
   "latest_generally_resolved": {
-    "dataDatestamp": 20260921,
-    "number": 1360,
-    "resolveTime": "2026-12-18T16:00:00Z",
+    "dataDatestamp": 20260922,
+    "number": 1361,
+    "resolveTime": "2026-12-21T16:00:00Z",
     "target": "target_ender_60"
   },
   "payout_scores": [
@@ -34,54 +34,54 @@
   ],
   "leaders": [
     {
-      "mmc60Rep": 0.017017237464941944,
+      "mmc60Rep": 0.017015251670122578,
       "rank": 1,
       "username": "valois300_1024"
     },
     {
-      "mmc60Rep": 0.017016739354253126,
+      "mmc60Rep": 0.016958072218065355,
       "rank": 2,
       "username": "hypochlorous"
     },
     {
-      "mmc60Rep": 0.016041259360758578,
+      "mmc60Rep": 0.015964916454200676,
       "rank": 3,
       "username": "valois200_1024"
     },
     {
-      "mmc60Rep": 0.015744010855310662,
+      "mmc60Rep": 0.015878061159044228,
       "rank": 4,
       "username": "glas007"
     },
     {
-      "mmc60Rep": 0.015538351446540713,
+      "mmc60Rep": 0.015647890763184548,
       "rank": 5,
       "username": "fors003"
     },
     {
-      "mmc60Rep": 0.015391894474866536,
+      "mmc60Rep": 0.015350849173899927,
       "rank": 6,
       "username": "valois400_1024"
     },
     {
-      "mmc60Rep": 0.014579819890094598,
+      "mmc60Rep": 0.014517117602531882,
       "rank": 7,
       "username": "kodama_ov"
     },
     {
-      "mmc60Rep": 0.014356757539875933,
+      "mmc60Rep": 0.014347969915325982,
       "rank": 8,
       "username": "fors002"
     },
     {
-      "mmc60Rep": 0.014217690841165104,
+      "mmc60Rep": 0.014148399040112312,
       "rank": 9,
       "username": "valois400_ty"
     },
     {
-      "mmc60Rep": 0.014197139506045155,
+      "mmc60Rep": 0.014079373643395213,
       "rank": 10,
-      "username": "tdd_model24"
+      "username": "tdd_model34"
     }
   ]
 }
