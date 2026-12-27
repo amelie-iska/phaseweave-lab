@@ -1,6 +1,6 @@
 {
   "schema": "phaseweave.numerai-front.v1",
-  "checked_utc": "2026-12-26T21:55:17+00:00",
+  "checked_utc": "2026-12-27T05:51:43+00:00",
   "leaderboard_metric": "MMC60 reputation",
   "latest_round": {
     "number": 1429,
